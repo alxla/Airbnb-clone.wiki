@@ -45,7 +45,7 @@
 1. git fetch --all
 2. git reset --hard origin/master
 
-### Supprimer la branche
+### Supprimer la branche locale suite à un merge
 10. git branch -a
 `Consulte les branches existantes`
 11. git sweep
