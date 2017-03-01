@@ -39,6 +39,11 @@
 9. bundle install
 `Installe l'intégralité des Gem`
 
+### Effacer les fichiers en local pour forcer la mise à jour avec les fichiers sur origin/master
+`Si vous n'arrivez pas à recharger les fichiers sur origin/master`
+1. git fetch --all
+2. git reset --hard origin/master
+
 ### Supprimer la branche
 10. git branch -a
 `Consulte les branches existantes`
