@@ -19,8 +19,8 @@
 1. git add /fichiers_à_modifier
 2. git commit -m "commentaires"
 3. git pull origin master
-'si pas de conflit, tout se passe bien'
-'si conflit, on les voit dans la console, à gérer'
+`si pas de conflit, tout se passe bien`
+`si conflit, on les voit dans la console, à gérer`
 
 ### Faire un merge de la branche et du master
 
