@@ -17,13 +17,9 @@
 ### Faire un merge de la branche et du master
 `Prérequis : Soumettre les modifications sur Git`
 1. (sous Github) faire une pull request
-
 2. (sous Github) Un collègue vérifie le code pushé
-
 3. (sous Github) Un collègue valide la modification ou demande des modifications supplémentaires
-
 4. (sous Github) Un collègue merge la branche avec le master
-
 5. git checkout master
 `Sortir de la branche et retourner sur le Master`
 5. git pull origin master
