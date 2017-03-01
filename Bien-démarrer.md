@@ -40,7 +40,8 @@
 `Installe l'intégralité des Gem`
 
 ### Effacer les fichiers en local pour forcer la mise à jour avec les fichiers sur origin/master
-`Si vous n'arrivez pas à recharger les fichiers sur origin/master`
+`Si vous n'arrivez pas à recharger les fichiers depuis origin/master`
+
 1. git fetch --all
 2. git reset --hard origin/master
 
