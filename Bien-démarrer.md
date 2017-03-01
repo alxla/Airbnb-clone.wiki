@@ -13,8 +13,19 @@
 `Commit la liste précédemment créée`
 5. git push origin nom-nouvelle-branche
 `Envoyer sur GitHub`
-6. git checkout master
+
+### Faire un merge de la branche et du master
+1. (sous Github) Un collègue vérifie le code pushé
+2. (sous Github) Il valide la modification ou demande des modifications supplémentaires
+3. (sous Github) Il merge la branche avec le master
+4. git checkout master
 `Sortir de la branche et retourner sur le Master`
+5. git pull origin master
+`Télécharge les mises à jour en Master`
+6. rails db:migrate
+`Mise à jour de la bdd`
+7. bundle install
+`Installe l'intégralité des Gem`
 
 ### Mettre à jour les fichiers en local
 7. git pull origin master
