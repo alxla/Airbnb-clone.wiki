@@ -27,9 +27,16 @@
 5. git pull origin master
 `Télécharge les mises à jour en Master`
 6. rails db:migrate
-`Mise à jour de la bdd`
+`Mise à jour de la bdd en local`
 7. bundle install
 `Installe l'intégralité des Gem`
+
+### déploiement continu sur Heroku
+
+1. heroku run rails db:migrate
+`Mise à jour de la bdd sur Heroku`
+2. heroku run rails db:seed
+`Chargement des seeds sur Heroku`
 
 ### Mettre à jour les fichiers en local
 7. git pull origin master
