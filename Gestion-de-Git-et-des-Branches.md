@@ -44,6 +44,7 @@
 `J'installe les Gem qui ne sont pas installées en local`
 
 ` /!\ Je dois mettre à jour Heroku car je suis en déploiement continu`
+
 8. heroku run rails db:migrate
 `Je mets à jour la Base de données en local`
 9. heroku run rails db:seed
