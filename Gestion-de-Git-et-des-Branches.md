@@ -1,5 +1,5 @@
-# Tutoriel fonctionnement 
-## Never work on Master branch!
+# ...Ou comment fonctionner correctement en équipe
+## Principle: Never work on Master branch!
 ### Je veux créer une nouvelle branche...
 1. git branch -a
 `Je consulte les branches existantes en local et en remote`
