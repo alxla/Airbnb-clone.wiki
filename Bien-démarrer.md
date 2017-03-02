@@ -1,12 +1,12 @@
 # Tutoriel fonctionnement 
 ## Never work on Master branch!
-### Créer une nouvelle branche
+### Je veux créer une nouvelle branche...
 1. git branch -a
 `Consulte les branches existantes`
 2. git checkout -b nom-nouvelle-branche
 `Création d'une nouvelle branche`
 
-### Soumettre les modifications sur Git
+### Je veux soumettre les modifications sur Git...
 3. git add /fichiers-modifiés
 `Ajouter en queue les fichiers modifiés uniquement`
 4. git commit -m "commentaire"
@@ -14,15 +14,16 @@
 5. git push origin nom-nouvelle-branche
 `Envoyer sur GitHub`
 
-### Remettre à niveau la branche avec la dernière version du master
+### Je veux remettre à niveau ma branche avec la dernière version du master...
 
 1. git add /fichiers_à_modifier
 2. git commit -m "commentaires"
+`Je sauvegarde mes fichiers par un commit`
 3. git pull origin master
 `si pas de conflit, tout se passe bien`
 `si conflit, on les voit dans la console, à gérer`
 
-### Faire un merge de la branche et du master
+### Je veux merger ma branche qui est terminée et le master...
 
 `Prérequis : Soumettre les modifications sur Git`
 
@@ -39,31 +40,30 @@
 7. bundle install
 `Installe l'intégralité des Gem`
 
-### déploiement continu sur Heroku
-
-1. heroku run rails db:migrate
+`Je dois mettre à jour Heroku car je suis en déploiement continu`
+8. heroku run rails db:migrate
 `Mise à jour de la bdd sur Heroku`
-2. heroku run rails db:seed
+9. heroku run rails db:seed
 `Chargement des seeds sur Heroku`
 
-### Mettre à jour les fichiers en local
-7. git pull origin master
+### Je veux mettre à jour ma branche ou mon master en local
+1. git pull origin master
 `Télécharge les mises à jour en Master`
-8. rails db:migrate
+2. rails db:migrate
 `Mise à jour de la bdd`
-9. bundle install
+3. bundle install
 `Installe l'intégralité des Gem`
 
-### Effacer les fichiers en local pour forcer la mise à jour avec les fichiers sur origin/master
+### Je veux effacer les fichiers en local pour forcer la mise à jour avec les fichiers sur origin/master
 `Si vous n'arrivez pas à recharger les fichiers depuis origin/master`
 
 1. git fetch --all
 2. git reset --hard origin/master
 
-### Supprimer la branche locale suite à un merge
-10. git branch -a
+### Je veux supprimer ma branche locale qui est terminée suite à un merge réussi
+1. git branch -a
 `Consulte les branches existantes`
-11. git sweep
+2. git sweep
 `Supprime en local la branche terminée`
-12. git branch -a
+3. git branch -a
 `Consulte les branches existantes`
