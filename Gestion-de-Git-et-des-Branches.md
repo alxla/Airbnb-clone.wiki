@@ -21,7 +21,9 @@
 2. git commit -m "_commentaires_"
 `Je commit les fichiers modifiés`
 3. git pull origin master
+
 `si pas de conflit, tout se passe bien`
+
 `si conflit, on les voit dans la console, à gérer`
 
 ### Je veux merger ma branche qui est terminée et le master...
