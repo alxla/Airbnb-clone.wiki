@@ -16,11 +16,12 @@
 
 ### Je veux remettre à niveau ma branche avec la dernière version du master...
 
-1. git add _fichiers-modifiés_
-`J'ajoute en queue les fichiers modifiés uniquement`
-2. git commit -m "_commentaires_"
-`Je commit les fichiers modifiés`
-3. git pull origin master
+1. git stash
+`Je mets de côté mes fichiers pour remettre à jour avec ceux du master`
+2. git pull origin master
+`Je télécharge les mises à jour du Master de GitHub`
+3. git stash pop
+`Je remets mes fichiers suite à l'importation du master`
 
 `si pas de conflit, tout se passe bien`
 
