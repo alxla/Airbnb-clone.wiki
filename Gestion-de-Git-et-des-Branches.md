@@ -2,9 +2,9 @@
 
 ## Principle: Never work on Master branch!
 
-### Je veux créer une nouvelle branche...
+### Je veux créer une nouvelle branche 👍 
 
-1. git branch -a
+1. `git branch -a`
 
 `Je consulte les branches existantes en local et en remote`
 
